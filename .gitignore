@@ -1,0 +1,31 @@
+# --- Python Environment ---
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Model & Large Assets ---
+# You may want to ignore these if you use Git LFS instead
+# final_caption_model.pth
+# flickr30k_features.pkl
+
+# --- Streamlit ---
+.streamlit/config.toml
+! .streamlit/  # Keep the folder, but ignore specific secrets if any
+
+# --- System & IDE ---
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- Logs & Performance ---
+*.log
+
+# --- Model & Large Assets ---
+*.pkl
+*.pth
+*.pt
+*.h5
+*.ckpt
+*.npz
+*.npy
